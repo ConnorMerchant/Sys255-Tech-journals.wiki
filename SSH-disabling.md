@@ -1,0 +1,1 @@
+this is a fantastic link to use as a guide https://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/disabling-ssh-logins-for-root#Step-2.3A-Disable-SSH-login-for-root to disable ssh you go into /etc/ssh/sshd_config then edit the PermitRootLogin to be "no" instead of "yes" use :wq to quit and save.
